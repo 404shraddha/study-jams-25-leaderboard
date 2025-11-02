@@ -14,6 +14,6 @@ export const mockPlayers: Player[] = [
   { id: '11', rank: 11, name: 'Sneha Raj', xp: 6780, title: 'Data Engineer' },
   { id: '12', rank: 12, name: 'Pooja Shriwas', xp: 6520, title: 'Code Catalyst' },
   { id: '13', rank: 13, name: 'Ayush Wankhade', xp: 6290, title: 'Platform Pioneer' },
-  { id: '14', rank: 14, name: 'Raja Kuma', xp: 6050, title: 'Infrastructure Innovator' },
+  { id: '14', rank: 14, name: 'Raja Kumar', xp: 6050, title: 'Infrastructure Innovator' },
   { id: '15', rank: 15, name: 'Sujal Thakur', xp: 5820, title: 'Cloud Navigator' },
 ];
